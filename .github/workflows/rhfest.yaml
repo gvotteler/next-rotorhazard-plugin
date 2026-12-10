@@ -14,7 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Run RHFest validation
-        uses: docker://ghcr.io/rotorhazard/rhfest-action:v2
+        uses: RotorHazard/rhfest-action@v4.0.0
